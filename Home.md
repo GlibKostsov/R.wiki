@@ -1,3 +1,4 @@
+<img src="http://s21.postimg.org/qmtv5tk0n/My_Photo44.png" width="100" heigth = "126">
 ## Glib KOSTSOV
 ---
 ####SKILLS
